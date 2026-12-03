@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Кристаллы — головоломка «три в ряд» на чистом HTML, CSS и JavaScript">
+<title>Кристаллы</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header><h1>КРИСТАЛЛЫ</h1><div class="tb"><button id="pz" type="button" aria-label="Пауза">❚❚</button><button id="sn" type="button" aria-label="Звук">🔊</button><button id="rs" type="button" aria-label="Заново">↻</button></div></header>
+  <div class="hud">
+    <div class="med" id="md"><b id="lv">1</b><small>уровень</small></div>
+    <div class="sc"><small>Счёт, цель <span id="gl">0</span></small><b id="sc">0</b><small>Рекорд <span id="bs">0</span></small></div>
+    <div class="mv"><small>Ходы</small><b id="mv">0</b></div>
+  </div>
+  <div class="bd" id="bd" role="application" aria-label="Игровое поле"></div>
+  <p class="hint">Меняйте соседние кристаллы: касанием или свайпом. 4 в ряд дают бомбу, 5 — радужный кристалл</p>
+</div>
+<div class="ov" id="ov"><div class="cd"><h2 id="ot"></h2><div class="stars" id="os"></div><p id="op"></p><div class="pk" id="pk" hidden><button id="lm" type="button">◀</button><span id="lp"></span><button id="lr" type="button">▶</button></div><button id="ob" type="button"></button><button id="ob2" class="gh" type="button" hidden></button></div></div>
+<div id="tt"></div>
+<script src="js/storage.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
